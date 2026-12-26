@@ -19,3 +19,5 @@ Notes on physics and engineering, for people who know the mathematics but have n
 - The pages work on a phone, in light and dark mode, and offline after you save them. Your own marks and notes stay in your browser.
 - The numbers and scenarios are invented examples. Before you measure, check the manual and the input limits of your own instrument.
 - Found a mistake? Please open an issue.
+- Written with AI help, from my own questions and corrections.
+- License: CC BY 4.0. You may share and change these notes if you name the source, Rom5Leo/study-notes, and say what you changed. The fonts inside the pages keep their own licenses.
